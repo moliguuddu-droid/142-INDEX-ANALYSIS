@@ -1,0 +1,8 @@
+{
+  "appId": "com.index142.app",
+  "appName": "142 INDEX",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
